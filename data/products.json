@@ -35,6 +35,14 @@
                     "stock": "AVAILABLE",
                     "url": "https://arte9.com/producto/sobre-the-dominance-of-god-one-piece-card-game-op-18/"
                 },
+                "https://arte9.com/producto/double-pack-set-vol-13-the-dominance-of-god/": {
+                    "store": "Arte9",
+                    "title": "DOUBLE PACK SET VOL.13 – . . .",
+                    "price": null,
+                    "price_text": "Sin precio",
+                    "stock": "OUT_OF_STOCK",
+                    "url": "https://arte9.com/producto/double-pack-set-vol-13-the-dominance-of-god/"
+                },
                 "https://arte9.com/producto/preventa-baroque-works-one-piece-ccg-st-38/": {
                     "store": "Arte9",
                     "title": "PREVENTA – BAROQUE WORKS . . .",
@@ -178,14 +186,6 @@
                     "price_text": "Sin precio",
                     "stock": "OUT_OF_STOCK",
                     "url": "https://arte9.com/producto/sobre-heroines-edition-vol-2-one-piece-card-game-eb-05/"
-                },
-                "https://arte9.com/producto/double-pack-set-vol-13-the-dominance-of-god/": {
-                    "store": "Arte9",
-                    "title": "DOUBLE PACK SET VOL.13 – . . .",
-                    "price": null,
-                    "price_text": "Sin precio",
-                    "stock": "OUT_OF_STOCK",
-                    "url": "https://arte9.com/producto/double-pack-set-vol-13-the-dominance-of-god/"
                 },
                 "https://arte9.com/producto/3rd-anniversary-set-chinese-version-one-piece-card-game-ingles/": {
                     "store": "Arte9",
@@ -1596,6 +1596,15 @@
         "Padis": {
             "initialized": true,
             "products": {
+                "https://www.padis-store.com/44997-one-piece-the-dominance-of-god-op18-sobre-12-cartas-ingles.html": {
+                    "store": "Padis",
+                    "title": "One Piece - The Dominance of God OP18: Sobre (12 Cartas) Inglés",
+                    "price": null,
+                    "price_text": "Sin precio",
+                    "stock": "AVAILABLE",
+                    "url": "https://www.padis-store.com/44997-one-piece-the-dominance-of-god-op18-sobre-12-cartas-ingles.html",
+                    "published_at": null
+                },
                 "https://www.padis-store.com/44996-one-piece-double-pack-dp-13-the-dominance-of-god-ingles.html": {
                     "store": "Padis",
                     "title": "One Piece - Double Pack DP-13 The Dominance of God (Inglés)",
@@ -1675,6 +1684,15 @@
                     "price_text": "Sin precio",
                     "stock": "AVAILABLE",
                     "url": "https://www.padis-store.com/43933-one-piece-the-time-of-battle-op16-sobre-12-ingles.html",
+                    "published_at": null
+                },
+                "https://www.padis-store.com/43644-one-piece-the-dominance-of-god-op18-caja-de-sobres-24-sobres-ingles.html": {
+                    "store": "Padis",
+                    "title": "One Piece - The Dominance of God OP18: Caja de Sobres (24 Sobres) Inglés",
+                    "price": null,
+                    "price_text": "Sin precio",
+                    "stock": "AVAILABLE",
+                    "url": "https://www.padis-store.com/43644-one-piece-the-dominance-of-god-op18-caja-de-sobres-24-sobres-ingles.html",
                     "published_at": null
                 },
                 "https://www.padis-store.com/43579-reserva-one-piece-set-sail-deck-set-sd01-ingles.html": {
