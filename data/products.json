@@ -3715,6 +3715,16 @@
                     "published_at": null,
                     "language": "EN"
                 },
+                "https://latiendascum.com/one-piece-tcg/11525-op19-case-r-05-03.html": {
+                    "store": "La Tienda Scum",
+                    "title": "OP19 Case R 05/03",
+                    "price": 1555.2,
+                    "price_text": "1555.20 €",
+                    "stock": "PREORDER",
+                    "url": "https://latiendascum.com/one-piece-tcg/11525-op19-case-r-05-03.html",
+                    "published_at": null,
+                    "language": "EN"
+                },
                 "https://latiendascum.com/one-piece-tcg/11564-op17-display-9981804513181.html": {
                     "store": "La Tienda Scum",
                     "title": "OP17 Display",
@@ -3732,16 +3742,6 @@
                     "price_text": "136.80 €",
                     "stock": "PREORDER",
                     "url": "https://latiendascum.com/one-piece-tcg/11526-op19-display-r-05-03-810199505350.html",
-                    "published_at": null,
-                    "language": "EN"
-                },
-                "https://latiendascum.com/one-piece-tcg/11525-op19-case-r-05-03.html": {
-                    "store": "La Tienda Scum",
-                    "title": "OP19 Case R 05/03",
-                    "price": 1555.2,
-                    "price_text": "1555.20 €",
-                    "stock": "PREORDER",
-                    "url": "https://latiendascum.com/one-piece-tcg/11525-op19-case-r-05-03.html",
                     "published_at": null,
                     "language": "EN"
                 },
