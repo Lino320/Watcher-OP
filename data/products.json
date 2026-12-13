@@ -227,6 +227,54 @@
                     "stock": "OUT_OF_STOCK",
                     "url": "https://arte9.com/producto/set-sail-deck-one-piece-sd-01/"
                 },
+                "https://arte9.com/producto/going-merry-tapete-one-piece-ultimate-guard/": {
+                    "store": "Arte9",
+                    "title": "GOING MERRY TAPETE – ONE . . .",
+                    "price": null,
+                    "price_text": "Sin precio",
+                    "stock": "AVAILABLE",
+                    "url": "https://arte9.com/producto/going-merry-tapete-one-piece-ultimate-guard/"
+                },
+                "https://arte9.com/producto/going-merry-fundas-100-one-piece-ultimate-guard/": {
+                    "store": "Arte9",
+                    "title": "GOING MERRY FUNDAS (100) ̵ . . .",
+                    "price": null,
+                    "price_text": "Sin precio",
+                    "stock": "AVAILABLE",
+                    "url": "https://arte9.com/producto/going-merry-fundas-100-one-piece-ultimate-guard/"
+                },
+                "https://arte9.com/producto/piracy-is-forever-fundas-100-one-piece-ultimate-guard/": {
+                    "store": "Arte9",
+                    "title": "PIRACY IS FOREVER FUNDAS (100) . . .",
+                    "price": null,
+                    "price_text": "Sin precio",
+                    "stock": "AVAILABLE",
+                    "url": "https://arte9.com/producto/piracy-is-forever-fundas-100-one-piece-ultimate-guard/"
+                },
+                "https://arte9.com/producto/netflix-one-piece-crew-sketch-fundas-100-one-piece-ultimate-guard/": {
+                    "store": "Arte9",
+                    "title": "NETFLIX ONE PIECE CREW SKETCH  . . .",
+                    "price": null,
+                    "price_text": "Sin precio",
+                    "stock": "AVAILABLE",
+                    "url": "https://arte9.com/producto/netflix-one-piece-crew-sketch-fundas-100-one-piece-ultimate-guard/"
+                },
+                "https://arte9.com/producto/netflix-one-piece-crew-fundas-100-one-piece-ultimate-guard/": {
+                    "store": "Arte9",
+                    "title": "NETFLIX ONE PIECE CREW FUNDAS  . . .",
+                    "price": null,
+                    "price_text": "Sin precio",
+                    "stock": "AVAILABLE",
+                    "url": "https://arte9.com/producto/netflix-one-piece-crew-fundas-100-one-piece-ultimate-guard/"
+                },
+                "https://arte9.com/producto/devil-fruits-fundas-100-one-piece-ultimate-guard/": {
+                    "store": "Arte9",
+                    "title": "DEVIL FRUITS FUNDAS (100) R . . .",
+                    "price": null,
+                    "price_text": "Sin precio",
+                    "stock": "AVAILABLE",
+                    "url": "https://arte9.com/producto/devil-fruits-fundas-100-one-piece-ultimate-guard/"
+                },
                 "https://arte9.com/producto/pack-6-starter-decks-one-piece-st-39-st44/": {
                     "store": "Arte9",
                     "title": "PACK (6) – STARTER DECKS . . .",
@@ -3705,6 +3753,16 @@
         "La Tienda Scum": {
             "initialized": true,
             "products": {
+                "https://latiendascum.com/one-piece-tcg/11107-eb05-display-9981804513556.html": {
+                    "store": "La Tienda Scum",
+                    "title": "EB05 Display",
+                    "price": 144.0,
+                    "price_text": "144.00 €",
+                    "stock": "AVAILABLE",
+                    "url": "https://latiendascum.com/one-piece-tcg/11107-eb05-display-9981804513556.html",
+                    "published_at": null,
+                    "language": "EN"
+                },
                 "https://latiendascum.com/one-piece-tcg/11598-op17-case-9981804513181.html": {
                     "store": "La Tienda Scum",
                     "title": "OP17 Case",
@@ -3722,6 +3780,16 @@
                     "price_text": "1555.20 €",
                     "stock": "PREORDER",
                     "url": "https://latiendascum.com/one-piece-tcg/11525-op19-case-r-05-03.html",
+                    "published_at": null,
+                    "language": "EN"
+                },
+                "https://latiendascum.com/one-piece-tcg/11266-op18-display-9981804513693.html": {
+                    "store": "La Tienda Scum",
+                    "title": "OP18  Display",
+                    "price": 144.0,
+                    "price_text": "144.00 €",
+                    "stock": "AVAILABLE",
+                    "url": "https://latiendascum.com/one-piece-tcg/11266-op18-display-9981804513693.html",
                     "published_at": null,
                     "language": "EN"
                 },
@@ -3752,16 +3820,6 @@
                     "price_text": "1728.00 €",
                     "stock": "OUT_OF_STOCK",
                     "url": "https://latiendascum.com/one-piece-tcg/11267-op18-case-9981804513709.html",
-                    "published_at": null,
-                    "language": "EN"
-                },
-                "https://latiendascum.com/one-piece-tcg/11266-op18-display-9981804513693.html": {
-                    "store": "La Tienda Scum",
-                    "title": "OP18  Display",
-                    "price": 144.0,
-                    "price_text": "144.00 €",
-                    "stock": "OUT_OF_STOCK",
-                    "url": "https://latiendascum.com/one-piece-tcg/11266-op18-display-9981804513693.html",
                     "published_at": null,
                     "language": "EN"
                 }
