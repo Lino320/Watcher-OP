@@ -1653,6 +1653,15 @@
                     "url": "https://www.padis-store.com/45022-one-piece-heroines-edition-vol2-eb05-sobre-12-cartas-ingles.html",
                     "published_at": null
                 },
+                "https://www.padis-store.com/44996-one-piece-double-pack-dp-13-the-dominance-of-god-ingles.html": {
+                    "store": "Padis",
+                    "title": "One Piece - Double Pack DP-13 The Dominance of God (Inglés)",
+                    "price": null,
+                    "price_text": "Sin precio",
+                    "stock": "AVAILABLE",
+                    "url": "https://www.padis-store.com/44996-one-piece-double-pack-dp-13-the-dominance-of-god-ingles.html",
+                    "published_at": null
+                },
                 "https://www.padis-store.com/44613-one-piece-the-worlds-strongest-warriors-op17-sobre-12-cartas-ingles.html": {
                     "store": "Padis",
                     "title": "One Piece - The World’s Strongest Warriors OP17: Sobre (12 Cartas) Inglés",
@@ -2568,7 +2577,7 @@
                     "title": "One Piece - OP17 - The World´s Strongest Warriors - Inglés",
                     "price": 197.9,
                     "price_text": "197.90 €",
-                    "stock": "AVAILABLE",
+                    "stock": "OUT_OF_STOCK",
                     "url": "https://theboosterbox.es/products/one-piece-op17-the-world-s-strongest-warriors",
                     "published_at": "2026-08-21T09:18:44+02:00",
                     "language": "EN"
@@ -3753,6 +3762,16 @@
         "La Tienda Scum": {
             "initialized": true,
             "products": {
+                "https://latiendascum.com/one-piece-tcg/11266-op18-display-9981804513693.html": {
+                    "store": "La Tienda Scum",
+                    "title": "OP18  Display",
+                    "price": 144.0,
+                    "price_text": "144.00 €",
+                    "stock": "AVAILABLE",
+                    "url": "https://latiendascum.com/one-piece-tcg/11266-op18-display-9981804513693.html",
+                    "published_at": null,
+                    "language": "EN"
+                },
                 "https://latiendascum.com/one-piece-tcg/11107-eb05-display-9981804513556.html": {
                     "store": "La Tienda Scum",
                     "title": "EB05 Display",
@@ -3760,6 +3779,16 @@
                     "price_text": "144.00 €",
                     "stock": "AVAILABLE",
                     "url": "https://latiendascum.com/one-piece-tcg/11107-eb05-display-9981804513556.html",
+                    "published_at": null,
+                    "language": "EN"
+                },
+                "https://latiendascum.com/one-piece-tcg/11564-op17-display-9981804513181.html": {
+                    "store": "La Tienda Scum",
+                    "title": "OP17 Display",
+                    "price": 200.0,
+                    "price_text": "200.00 €",
+                    "stock": "AVAILABLE",
+                    "url": "https://latiendascum.com/one-piece-tcg/11564-op17-display-9981804513181.html",
                     "published_at": null,
                     "language": "EN"
                 },
@@ -3780,26 +3809,6 @@
                     "price_text": "1555.20 €",
                     "stock": "PREORDER",
                     "url": "https://latiendascum.com/one-piece-tcg/11525-op19-case-r-05-03.html",
-                    "published_at": null,
-                    "language": "EN"
-                },
-                "https://latiendascum.com/one-piece-tcg/11266-op18-display-9981804513693.html": {
-                    "store": "La Tienda Scum",
-                    "title": "OP18  Display",
-                    "price": 144.0,
-                    "price_text": "144.00 €",
-                    "stock": "AVAILABLE",
-                    "url": "https://latiendascum.com/one-piece-tcg/11266-op18-display-9981804513693.html",
-                    "published_at": null,
-                    "language": "EN"
-                },
-                "https://latiendascum.com/one-piece-tcg/11564-op17-display-9981804513181.html": {
-                    "store": "La Tienda Scum",
-                    "title": "OP17 Display",
-                    "price": 200.0,
-                    "price_text": "200.00 €",
-                    "stock": "AVAILABLE",
-                    "url": "https://latiendascum.com/one-piece-tcg/11564-op17-display-9981804513181.html",
                     "published_at": null,
                     "language": "EN"
                 },
