@@ -16,7 +16,7 @@
                     "title": "THE DESERT PRINCESS AND THE PI . . .",
                     "price": null,
                     "price_text": "Sin precio",
-                    "stock": "PREORDER",
+                    "stock": "AVAILABLE",
                     "url": "https://arte9.com/producto/preventa-the-desert-princess-and-the-pirates-one-piece-ccg-st-37/"
                 },
                 "https://arte9.com/producto/preventa-pack-decks-2-one-piece-ccg-st-37-y-st-38/": {
@@ -128,7 +128,7 @@
                     "title": "LUFFY ORANGE TIN PACK –  . . .",
                     "price": null,
                     "price_text": "Sin precio",
-                    "stock": "AVAILABLE",
+                    "stock": "OUT_OF_STOCK",
                     "url": "https://arte9.com/producto/luffy-orange-tin-pack-one-piece-ccg-ts-03/"
                 },
                 "https://arte9.com/producto/luffy-red-tin-pack-one-piece-ccg-ts-03/": {
@@ -136,7 +136,7 @@
                     "title": "LUFFY RED TIN PACK – ONE . . .",
                     "price": null,
                     "price_text": "Sin precio",
-                    "stock": "AVAILABLE",
+                    "stock": "OUT_OF_STOCK",
                     "url": "https://arte9.com/producto/luffy-red-tin-pack-one-piece-ccg-ts-03/"
                 },
                 "https://arte9.com/producto/boa-hancock-purple-tin-pack-one-piece-ccg-ts-03/": {
@@ -160,7 +160,7 @@
                     "title": "SHANKS 2 TIN PACK – ONE  . . .",
                     "price": null,
                     "price_text": "Sin precio",
-                    "stock": "AVAILABLE",
+                    "stock": "OUT_OF_STOCK",
                     "url": "https://arte9.com/producto/shanks-2-tin-pack-one-piece-ccg-ts-03/"
                 },
                 "https://arte9.com/producto/shanks-1-tin-pack-one-piece-ccg-ts-03/": {
@@ -384,7 +384,7 @@
                     "title": "ILLUSTRATION BOX #07 – O . . .",
                     "price": null,
                     "price_text": "Sin precio",
-                    "stock": "AVAILABLE",
+                    "stock": "OUT_OF_STOCK",
                     "url": "https://arte9.com/producto/illustration-box-07-one-piece-card-game-vol-7/"
                 },
                 "https://arte9.com/producto/kid-starter-deck-one-piece-st-36/": {
@@ -2503,7 +2503,7 @@
                     "title": "One Piece Card Game | Starter Deck: Monkey D. Luffy (ST31) - Inglés",
                     "price": 19.9,
                     "price_text": "19.90 €",
-                    "stock": "AVAILABLE",
+                    "stock": "OUT_OF_STOCK",
                     "url": "https://www.therarebox.es/producto/one-piece-card-game-starter-deck-monkey-d-luffy-st31-ingles",
                     "published_at": null,
                     "language": "EN"
