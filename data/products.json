@@ -2181,6 +2181,76 @@
         "Madrid Norte TCG": {
             "initialized": true,
             "products": {
+                "https://madridnortetcg.com/products/funko-pop-one-piece-sanji-egghead-2167": {
+                    "store": "Madrid Norte TCG",
+                    "title": "Funko Pop! One Piece – Sanji (Egghead) #2167",
+                    "price": 14.95,
+                    "price_text": "14.95 €",
+                    "stock": "PREORDER",
+                    "url": "https://madridnortetcg.com/products/funko-pop-one-piece-sanji-egghead-2167",
+                    "published_at": "2026-12-19T13:12:05+01:00",
+                    "language": "EN"
+                },
+                "https://madridnortetcg.com/products/funko-pop-one-piece-donquixote-doflamingo-refresh-2237": {
+                    "store": "Madrid Norte TCG",
+                    "title": "Funko Pop! One Piece – Donquixote Doflamingo (Refresh) #2237",
+                    "price": 14.95,
+                    "price_text": "14.95 €",
+                    "stock": "PREORDER",
+                    "url": "https://madridnortetcg.com/products/funko-pop-one-piece-donquixote-doflamingo-refresh-2237",
+                    "published_at": "2026-12-19T13:12:05+01:00",
+                    "language": "EN"
+                },
+                "https://madridnortetcg.com/products/funko-pop-one-piece-nami-llorando-1772": {
+                    "store": "Madrid Norte TCG",
+                    "title": "Funko Pop! One Piece – Nami llorando #1772",
+                    "price": 15.9,
+                    "price_text": "15.90 €",
+                    "stock": "PREORDER",
+                    "url": "https://madridnortetcg.com/products/funko-pop-one-piece-nami-llorando-1772",
+                    "published_at": "2026-12-19T13:12:04+01:00",
+                    "language": "EN"
+                },
+                "https://madridnortetcg.com/products/funko-pop-one-piece-roronoa-zoro-wano-923": {
+                    "store": "Madrid Norte TCG",
+                    "title": "Funko Pop! One Piece – Roronoa Zoro (Wano) #923",
+                    "price": 14.95,
+                    "price_text": "14.95 €",
+                    "stock": "PREORDER",
+                    "url": "https://madridnortetcg.com/products/funko-pop-one-piece-roronoa-zoro-wano-923",
+                    "published_at": "2026-12-19T13:12:04+01:00",
+                    "language": "EN"
+                },
+                "https://madridnortetcg.com/products/funko-pop-one-piece-nico-robin-egghead-2137": {
+                    "store": "Madrid Norte TCG",
+                    "title": "Funko Pop! One Piece – Nico Robin (Egghead) #2137",
+                    "price": 15.95,
+                    "price_text": "15.95 €",
+                    "stock": "PREORDER",
+                    "url": "https://madridnortetcg.com/products/funko-pop-one-piece-nico-robin-egghead-2137",
+                    "published_at": "2026-12-19T13:12:04+01:00",
+                    "language": "EN"
+                },
+                "https://madridnortetcg.com/products/funko-pop-one-piece-brook-bonekichi-924": {
+                    "store": "Madrid Norte TCG",
+                    "title": "Funko Pop! One Piece – Brook Bonekichi #924",
+                    "price": 15.9,
+                    "price_text": "15.90 €",
+                    "stock": "PREORDER",
+                    "url": "https://madridnortetcg.com/products/funko-pop-one-piece-brook-bonekichi-924",
+                    "published_at": "2026-12-19T13:12:04+01:00",
+                    "language": "EN"
+                },
+                "https://madridnortetcg.com/products/dobble-one-piece-zygomatic-es": {
+                    "store": "Madrid Norte TCG",
+                    "title": "Dobble One Piece – juego de cartas (ES)",
+                    "price": 14.95,
+                    "price_text": "14.95 €",
+                    "stock": "OUT_OF_STOCK",
+                    "url": "https://madridnortetcg.com/products/dobble-one-piece-zygomatic-es",
+                    "published_at": "2026-12-19T12:30:50+01:00",
+                    "language": "EN"
+                },
                 "https://madridnortetcg.com/products/funko-pop-kaido-dragon-form-1623-one-piece-jumbo": {
                     "store": "Madrid Norte TCG",
                     "title": "Funko Pop! Jumbo One Piece – Kaido Dragon Form #1623",
