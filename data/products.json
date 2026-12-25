@@ -1842,15 +1842,6 @@
                     "url": "https://www.padis-store.com/43057-reserva-one-piece-the-worlds-strongest-warriors-op17-caja-de-sobres-24-ingles.html",
                     "published_at": null
                 },
-                "https://www.padis-store.com/42882-one-piece-illustration-box-ib08-ingles.html": {
-                    "store": "Padis",
-                    "title": "One Piece - Illustration Box IB08 (Inglés)",
-                    "price": null,
-                    "price_text": "Sin precio",
-                    "stock": "AVAILABLE",
-                    "url": "https://www.padis-store.com/42882-one-piece-illustration-box-ib08-ingles.html",
-                    "published_at": null
-                },
                 "https://www.padis-store.com/42636-reserva-one-piece-st36-starter-deck-ingles.html": {
                     "store": "Padis",
                     "title": "One Piece - Eustass Captain Kid Starter Deck ST36 (Inglés)",
@@ -2618,7 +2609,7 @@
                     "title": "One Piece Card Game | Starter Deck: Monkey D. Luffy (ST31) - Inglés",
                     "price": 19.9,
                     "price_text": "19.90 €",
-                    "stock": "OUT_OF_STOCK",
+                    "stock": "AVAILABLE",
                     "url": "https://www.therarebox.es/producto/one-piece-card-game-starter-deck-monkey-d-luffy-st31-ingles",
                     "published_at": null,
                     "language": "EN"
@@ -2638,7 +2629,7 @@
                     "title": "One Piece Card Game | Starter Deck: Roronoa Zoro (ST32) - Inglés",
                     "price": 19.9,
                     "price_text": "19.90 €",
-                    "stock": "OUT_OF_STOCK",
+                    "stock": "AVAILABLE",
                     "url": "https://www.therarebox.es/producto/one-piece-card-game-starter-deck-roronoa-zoro-st32-ingles",
                     "published_at": null,
                     "language": "EN"
