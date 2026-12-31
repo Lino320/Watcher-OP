@@ -2572,6 +2572,16 @@
         "The Rare Box": {
             "initialized": true,
             "products": {
+                "https://www.therarebox.es/producto/fundas-oficiales-one-piece-card-game-official-sleeves-store-edition-vol-7-water-seven-70-unidades": {
+                    "store": "The Rare Box",
+                    "title": "fundas oficiales Bandai de One Piece",
+                    "price": null,
+                    "price_text": "Sin precio",
+                    "stock": "AVAILABLE",
+                    "url": "https://www.therarebox.es/producto/fundas-oficiales-one-piece-card-game-official-sleeves-store-edition-vol-7-water-seven-70-unidades",
+                    "published_at": null,
+                    "language": "EN"
+                },
                 "https://www.therarebox.es/producto/one-piece-card-game-illustration-box-ib07-rayleigh-shakuyaku-ingles": {
                     "store": "The Rare Box",
                     "title": "One Piece Card Game | Illustration Box (IB07) – Rayleigh / Shakuyaku (Inglés)",
